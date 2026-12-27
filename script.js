@@ -3,7 +3,7 @@
 // ==========================================
 const CONFIG = {
   password: "4013",
-  lockTitle: "Hi Toty",
+  lockTitle: "Hi Maloktyyy",
   recipient: "Malokaaa",
   sender: "Your Person",
   letterTitle: "To My Honey",
